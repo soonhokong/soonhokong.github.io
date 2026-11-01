@@ -42,7 +42,7 @@ the [CADE Skolem Award][cade-skolem] for my contributions to the [Lean programmi
 Software
 --------
 
- - [Lean][lean]: Contributor (2013 -- ) ([more info](lean/index.html))
+ - [Lean][lean]: Contributor (2013 -- ) ([Lean Weekly](https://leanweekly.news/), [Papers with Lean](https://paperswithlean.com/))
  - [dReal4][dreal4]: Maintainer (2013 -- )
  - [Drake][drake]: Platform-reviewer / Contributor (2016 -- 2021)
  
