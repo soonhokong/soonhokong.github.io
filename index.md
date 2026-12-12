@@ -15,7 +15,9 @@ My research focuses on agentic coding, where trust is the bottleneck
 to unlocking real productivity gains. I pursue a neurosymbolic
 approach that combines AI with automated and interactive theorem
 proving, so that coding agents can ship faster while delivering code
-with machine-checked correctness guarantees. I earned my PhD from
+with machine-checked correctness guarantees. I am the technical lead
+of [Project C2 (Code Confidence)][project-c2], a neurosymbolic
+technique that finds the bugs AI models miss. I earned my PhD from
 [Carnegie Mellon University][CMU] under [Prof. Edmund Clarke][EMC],
 focusing on delta-decision procedures.
 
@@ -32,6 +34,7 @@ the [CADE Skolem Award][cade-skolem] for my contributions to the [Lean programmi
 [TRI]: https://www.tri.global
 [EMC]: https://en.wikipedia.org/wiki/Edmund_M._Clarke
 [CMU]: https://www.cs.cmu.edu/
+[project-c2]: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss
 [cade-skolem]: https://cadeinc.org/Skolem-Award
 [sigplan-software]: https://www.sigplan.org/Awards/Software/
 [email]: ./img/email.svg "email" width=25px height=25px style="vertical-align: middle;"
@@ -73,6 +76,8 @@ Patents
 
 Talks
 -----
+ * 2026/12/12 **Project C2** @[Workshop on AI for Verifiable Coding][VeriCoding26], NeurIPS 2026, Atlanta, GA.
+   [[Slides](./talks/20261212_project_c2.pdf)/[Blog][project-c2]]
  * 2026/07/13 **Lean into Verifiable Coding** @Seoul National University Graduate School of Data Science, Seoul, South Korea.
  * 2026/01/26 **Lean into Verifiable Intelligence** @[Workshop on Post-AI Formal Methods (P-AI-FM)][P-AI-FM], AAAI-26, Singapore.
  * 2025/07/11 **Lean into Verifiable Intelligence** @LeanQC (Quantum Computing), University of Michigan, Ann Arbor, MI.
@@ -123,6 +128,7 @@ Talks
  * 2009/08/15 **PCC Framework for Program Generators** @[PCC 2009][PCC09], Los Angeles, U.S.A
    [[Slides](./talks/20090815.pdf)]
 
+[VeriCoding26]: https://vericodegen.github.io/
 [P-AI-FM]: https://www.p-ai-fm.com/
 [CAV18]: http://cavconference.org/2018
 [FOMA18]: https://www.andrew.cmu.edu/user/avigad/meetings/foma_workshop
