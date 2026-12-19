@@ -1,7 +1,7 @@
 Title:   Soonho Kong | Amazon Web Services
 Author:  Soonho Kong
 Date:    11 July 2025
-Description: Principal Applied Scientist at Amazon Web Services, Velocity Labs (Agentic AI)
+Description: Principal Applied Scientist at Amazon Web Services, Velocity Labs
 Language: en
 CSS: css/tufte.min.css
 xhtml header: <script async src="https://www.googletagmanager.com/gtag/js?id=UA-38178018-3"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'UA-38178018-3');</script>
@@ -9,20 +9,16 @@ xhtml header: <script async src="https://www.googletagmanager.com/gtag/js?id=UA-
 Soonho Kong
 ===========
 
-I'm a Principal Applied Scientist at [Amazon Web Services][AWS],
-working on Velocity Labs within the Agentic AI organization.
-My research focuses on agentic coding, where trust is the bottleneck
-to unlocking real productivity gains. I pursue a neurosymbolic
-approach that combines AI with automated and interactive theorem
-proving, so that coding agents can ship faster while delivering code
-with machine-checked correctness guarantees. I am the technical lead
-of [Project C2 (Code Confidence)][project-c2], a neurosymbolic
-technique that finds the bugs AI models miss. I earned my PhD from
-[Carnegie Mellon University][CMU] under [Prof. Edmund Clarke][EMC],
-focusing on delta-decision procedures.
+I am a Principal Applied Scientist in Velocity Labs at
+[Amazon Web Services][AWS] (AWS). I design and build systems that
+combine formal verification with AI, so that AI can produce trusted
+work at scale and improve itself under machine-checked guarantees. At
+AWS, I lead [Project C2 (Code Confidence)][project-c2], which pairs AI
+agents with automated reasoning to find the bugs that AI models miss.
 
-I received the [ACM SIGPLAN Programming Languages Software Award][sigplan-software] and 
-the [CADE Skolem Award][cade-skolem] for my contributions to the [Lean programming language and proof assistant][lean].
+I am a co-recipient of the 2025 [ACM SIGPLAN Programming Languages Software Award][sigplan-software] and
+the 2025 [CADE Skolem Award][cade-skolem] for the [Lean programming language and proof assistant][lean].
+I received my PhD in Computer Science from [Carnegie Mellon University][CMU] under [Prof. Edmund Clarke][EMC].
 
 ![email]  <a target="_blank" href="https://mailhide.io/e/HHFX0LX2">email address</a>\
 ![github] [`github.com/soonhokong`](https://github.com/soonhokong)\
@@ -35,6 +31,7 @@ the [CADE Skolem Award][cade-skolem] for my contributions to the [Lean programmi
 [EMC]: https://en.wikipedia.org/wiki/Edmund_M._Clarke
 [CMU]: https://www.cs.cmu.edu/
 [project-c2]: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss
+[project-c2-page]: https://aws.amazon.com/ai/agentic-ai/c2/
 [cade-skolem]: https://cadeinc.org/Skolem-Award
 [sigplan-software]: https://www.sigplan.org/Awards/Software/
 [email]: ./img/email.svg "email" width=25px height=25px style="vertical-align: middle;"
@@ -42,9 +39,10 @@ the [CADE Skolem Award][cade-skolem] for my contributions to the [Lean programmi
 [cv]: ./img/cv.svg "cv" width=25px height=25px style="vertical-align: middle;"
 [location]: ./img/location.svg "location" width=25px height=25px style="vertical-align: middle;"
 
-Software
---------
+Software / Services
+-------------------
 
+ - [AWS Project C2][project-c2-page]: Project lead ([Blog][project-c2])
  - [Lean][lean]: Contributor (2013 -- ) ([Lean Weekly](https://leanweekly.news/), [Papers with Lean](https://paperswithlean.com/))
  - [dReal4][dreal4]: Maintainer (2013 -- )
  - [Drake][drake]: Platform-reviewer / Contributor (2016 -- 2021)
