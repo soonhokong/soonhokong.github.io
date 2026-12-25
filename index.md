@@ -44,9 +44,12 @@ Software / Services
 
  - [AWS Project C2][project-c2-page]: Project lead ([Blog][project-c2])
  - [Lean][lean]: Contributor (2013 -- ) ([Lean Weekly](https://leanweekly.news/), [Papers with Lean](https://paperswithlean.com/))
+ - [Doppio][doppio]: Maintainer (2026 -- ) ([Blog][doppio-blog])
  - [dReal4][dreal4]: Maintainer (2013 -- )
  - [Drake][drake]: Platform-reviewer / Contributor (2016 -- 2021)
  
+[doppio]: https://github.com/leanprover/doppio
+[doppio-blog]: https://leanprover.github.io/doppio/
 [dreal4]: https://github.com/dreal/dreal4
 [drake]: https://drake.mit.edu
 [lean]: http://lean-lang.org
